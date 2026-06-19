@@ -1,0 +1,14 @@
+User opens website.
+if user came from dashboard page: go to login page
+if not and there is a default set saved login: go to dashbaord. 
+else login page. 
+ 
+login page has box showing all saved logins, when clicked goes to dashboard.
+link button also there in login page, (works like signup) when clicked shows another form with roll number and password, and verify and save button(dsiabled). once user enters data dn clicks verify, backend checks and says whether they are valid ornot and then save button enables. when saved, creds saved encrypted to device. and in login page saved logins box it adds to list. and there any one login only can be put as default login. also eveyrtime login page comes up check for all saved logins in the local storage.
+
+when user goes to dashboard page, first their creds sent to backend and backend checks:
+if frontend receives response as invalid creds then delte that roll numebr saved login / show as invalid creds in login page saved logins box's that roll number row. so when thye try to open them (the invalid creds saved logins) should show a form with roll number and password where roll num field is locked because they are editing the row. and the verify save button work the same like in link form. 
+
+in dashboard we show the data and a button to go login page. so when user clicks that they go to login page, else they default thing is when user opens our site, directly check saved default login and perform the above process and shwo dashboard.
+
+also the every row in saved logins box in login page will have edit button and delete button. 
