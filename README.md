@@ -227,13 +227,6 @@ Deployment stack:
 
 ![Mobile View](screenshots/9-mobile-view.png)
 
-## Future Improvements
-
-* Implementation of a password reset flow for locked accounts.
-* Support for additional college campuses.
-* Export feature for students to download their attendance reports as PDF/CSV.
-* Detailed historical tracking of daily attendance changes.
-
 ## Author
 
 * **[Sandeep Reddy](https://sandyy.in)** (Project Website: [attendance.sandyy.in](https://attendance.sandyy.in))
